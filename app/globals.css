@@ -1,0 +1,107 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 210 40% 98%;
+    --foreground: 213 71% 15%;
+    --card: 0 0% 100%;
+    --card-foreground: 213 71% 15%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 213 71% 15%;
+    --primary: 24 100% 55%;
+    --primary-foreground: 213 71% 15%;
+    --secondary: 213 71% 15%;
+    --secondary-foreground: 0 0% 100%;
+    --muted: 210 40% 94%;
+    --muted-foreground: 215 25% 40%;
+    --accent: 217 100% 95%;
+    --accent-foreground: 213 71% 15%;
+    --destructive: 0 78% 52%;
+    --destructive-foreground: 0 0% 100%;
+    --success: 152 60% 38%;
+    --success-foreground: 0 0% 100%;
+    --warning: 38 92% 50%;
+    --warning-foreground: 213 71% 15%;
+    --border: 214 32% 88%;
+    --input: 214 32% 84%;
+    --ring: 24 100% 55%;
+    --chart-1: 24 100% 55%;
+    --chart-2: 217 100% 61%;
+    --chart-3: 213 71% 15%;
+    --chart-4: 152 60% 38%;
+    --chart-5: 38 92% 50%;
+    --radius: 0.75rem;
+  }
+
+  .dark {
+    --background: 214 50% 6%;
+    --foreground: 210 40% 96%;
+    --card: 213 45% 9%;
+    --card-foreground: 210 40% 96%;
+    --popover: 213 45% 9%;
+    --popover-foreground: 210 40% 96%;
+    --primary: 24 100% 55%;
+    --primary-foreground: 213 71% 10%;
+    --secondary: 213 40% 16%;
+    --secondary-foreground: 210 40% 96%;
+    --muted: 213 35% 16%;
+    --muted-foreground: 215 20% 68%;
+    --accent: 213 40% 18%;
+    --accent-foreground: 210 40% 96%;
+    --destructive: 0 72% 56%;
+    --destructive-foreground: 0 0% 100%;
+    --success: 152 55% 42%;
+    --success-foreground: 0 0% 100%;
+    --warning: 38 92% 55%;
+    --warning-foreground: 213 71% 10%;
+    --border: 213 30% 20%;
+    --input: 213 30% 24%;
+    --ring: 24 100% 55%;
+    --chart-1: 24 100% 55%;
+    --chart-2: 217 100% 61%;
+    --chart-3: 210 40% 70%;
+    --chart-4: 152 55% 42%;
+    --chart-5: 38 92% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-background text-foreground antialiased;
+  }
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-heading;
+  }
+}
+
+@layer utilities {
+  .container-page {
+    @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

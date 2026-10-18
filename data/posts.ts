@@ -1,0 +1,121 @@
+import { Post } from '@/types';
+import { img } from './images';
+
+export const posts: Post[] = [
+  {
+    slug: 'fcl-vs-lcl-which-is-right',
+    title: 'FCL vs LCL: Which Container Option Is Right for Your Shipment?',
+    excerpt: 'Choosing between a full container and a shared one changes your cost, speed and risk. Here is a practical way to decide.',
+    category: 'Sea Freight',
+    date: '2026-09-28',
+    readTime: '6 min read',
+    image: img('9716365'),
+    imageAlt: 'Aerial view of stacked shipping containers',
+    author: 'Peter Ndaki',
+    sections: [
+      { heading: 'The core trade-off', paragraphs: ['FCL (Full Container Load) gives you an exclusive container: faster handling, no co-loading risk, and simpler security. LCL (Less than Container Load) lets you buy only the space you need, measured in CBM, which is why it is the default for SMEs moving a few pallets.', 'The decision mostly comes down to volume. As a rule of thumb, if your cargo exceeds 15 CBM or about 6 tonnes, FCL usually becomes cheaper per unit — and it arrives faster because there is no consolidation wait either end.'] },
+      { heading: 'When LCL wins', paragraphs: ['LCL is the right call when cash flow matters more than a few days of transit. You can restock monthly instead of quarterly, and you avoid paying for empty space.', 'Watch the caveats: LCL attracts destination deconsolidation charges, and cargo shares a container with strangers — pack well and label clearly.'] },
+      { heading: 'When FCL wins', paragraphs: ['Choose FCL when you fill most of a box, when cargo is fragile or high-value, or when your supplier can stuff the container at origin. Fewer hands touch the goods.', 'FCL also simplifies customs: one entry, one container number, one seal.'] },
+      { heading: 'A quick decision checklist', paragraphs: ['Still unsure? Run through these questions:'], list: ['Is my cargo over 15 CBM or 6 tonnes? Lean FCL.', 'Is it fragile, high-value or moisture-sensitive? Lean FCL.', 'Do I need to ship less than a container to keep stock moving? LCL.', 'Is my supplier able to stuff a full container? That favours FCL.', 'Do I need the fastest possible ocean option? FCL avoids consolidation delays.'] },
+      { heading: 'How we can help', paragraphs: ['Send us your cargo list and we will price both options side by side, including destination charges, so you can compare the true landed cost rather than just the freight rate.'] },
+    ],
+  },
+  {
+    slug: 'air-freight-china-to-tanzania-guide',
+    title: 'Air Freight from China to Tanzania: A Practical Guide',
+    excerpt: 'Routes, transit times, chargeable weight and paperwork — what importers should know before flying cargo from China.',
+    category: 'Air Freight',
+    date: '2026-09-14',
+    readTime: '7 min read',
+    image: img('40118381'),
+    imageAlt: 'Cargo aircraft on the tarmac at dawn',
+    author: 'Neema Shirima',
+    sections: [
+      { heading: 'Why importers choose air', paragraphs: ['Sea freight from China to Dar es Salaam takes around four weeks port to port. Air freight compresses that to under a week, which is why electronics, fashion, spare parts and urgent project cargo regularly fly.'] },
+      { heading: 'Typical routes and times', paragraphs: ['Most cargo flies Guangzhou (CAN) or Shanghai (PVG) to Dar es Salaam via Gulf hubs such as Dubai or Doha, or via Nairobi and Addis Ababa.', 'Expect 4-7 days total from pickup at your supplier to availability at our Dar es Salaam warehouse, including consolidation and clearance preparation.'] },
+      { heading: 'Understanding chargeable weight', paragraphs: ['Airlines bill the greater of actual weight and volumetric weight, calculated as length x width x height in centimetres divided by 6000. A 10 kg box of lampshades can be billed as 30 kg because of the space it occupies.', 'This is why our quote form asks for dimensions, not just weight — and why our calculator is worth a minute before you order.'] },
+      { heading: 'Paperwork that prevents delays', paragraphs: ['Have these ready before the cargo ships:'], list: ['Commercial invoice with realistic values', 'Packing list with piece counts and dimensions', 'PVoC / certificate of conformity where the product class requires it', 'Import permit for regulated goods', 'Correct consignee details matching your TIN registration'] },
+      { heading: 'Working with a forwarder', paragraphs: ['A forwarder who consolidates weekly gets better rates than one-off bookings and catches documentation problems before departure. If your cargo is urgent, tell us the deadline — we will tell you honestly whether air is the right mode.'] },
+    ],
+  },
+  {
+    slug: 'incoterms-explained-importers',
+    title: 'Incoterms Explained: What EXW, FOB, CIF and DDP Mean for You',
+    excerpt: 'The three letters on your proforma invoice decide who pays for what. A plain-language guide for Tanzanian importers.',
+    category: 'Guides',
+    date: '2026-08-30',
+    readTime: '8 min read',
+    image: img('7519246'),
+    imageAlt: 'Aerial shot of cargo containers in a logistics hub',
+    author: 'Fatma Ally',
+    sections: [
+      { heading: 'Why Incoterms matter', paragraphs: ['Incoterms are standard trade terms that split responsibilities between buyer and seller: who arranges transport, who pays freight and insurance, and where risk transfers. The term on your purchase order affects your landed cost more than most people expect.'] },
+      { heading: 'EXW — Ex Works', paragraphs: ['The seller makes goods available at their premises and you handle everything after: pickup, export clearance in the origin country, freight, insurance and import. Cheapest on paper, but you carry all the logistics risk.', 'If your supplier quotes EXW, make sure your forwarder has a reliable origin partner — that is exactly what our door-to-door service provides.'] },
+      { heading: 'FOB — Free On Board', paragraphs: ['The seller delivers the goods onto the vessel at the origin port and clears them for export. From that point, freight, insurance and import costs are yours.', 'FOB is a common and reasonably balanced choice: the seller handles local logistics they know best, you control the main carriage.'] },
+      { heading: 'CIF — Cost, Insurance and Freight', paragraphs: ['The seller pays freight and minimum insurance to your destination port, but risk transfers earlier than many buyers assume, and destination charges are still yours.', 'CIF looks convenient but often bundles expensive destination fees. Compare the total landed cost against FOB before accepting it.'] },
+      { heading: 'DDP — Delivered Duty Paid', paragraphs: ['The seller delivers to your door with duties paid. Maximum convenience for you, maximum obligation for them — and because import duty and VAT in Tanzania are significant, DDP prices are often inflated or under-declared.', 'We recommend caution: under-declared DDP shipments create customs compliance risk that lands on the importer of record.'] },
+      { heading: 'Our rule of thumb', paragraphs: ['FOB or EXW with your own forwarder usually gives the best visibility and cost control. Whatever term you agree, ask us to sanity-check the quote — a five-minute review has saved clients thousands in bundled destination charges.'] },
+    ],
+  },
+  {
+    slug: 'customs-clearance-tips-tanzania',
+    title: '7 Customs Clearance Tips That Save Time (and Money) in Tanzania',
+    excerpt: 'Most clearance delays come from paperwork, not TRA. Avoid the mistakes we see every week.',
+    category: 'Customs',
+    date: '2026-08-12',
+    readTime: '5 min read',
+    image: img('39621567'),
+    imageAlt: 'Industrial port with cargo ships at night',
+    author: 'Fatma Ally',
+    sections: [
+      { heading: '1. Lodge documents before arrival', paragraphs: ['Pre-arrival lodgement on TANCIS is the single biggest time-saver. Cargo that arrives with an entry already assessed often releases within a day; cargo that arrives to paperwork waits in a queue of hundreds.'] },
+      { heading: '2. Classify correctly the first time', paragraphs: ['Wrong HS codes trigger reassessment, queries and sometimes penalties. If you are unsure, ask us — a correct classification note attached to the entry prevents most disputes.'] },
+      { heading: '3. Match invoice values to reality', paragraphs: ['TRA increasingly verifies values against market data. Under-invoicing saves duty today and costs multiples in penalties and delayed cargo tomorrow.'] },
+      { heading: '4. Get the PVoC early', paragraphs: ['Certificates of conformity must be obtained before shipment, in the origin country. Arranging one after arrival means storage charges while inspectors play catch-up.'] },
+      { heading: '5. Keep your TIN and VRN records clean', paragraphs: ['Entries under mismatched TIN details stall in verification. Make sure the importing entity on the invoice matches the TIN used for the entry.'] },
+      { heading: '6. Budget the duty before you order', paragraphs: ['Know your landed cost — freight plus duty plus VAT plus local charges — before confirming the purchase order. We provide duty estimates for any HS code on request.'] },
+      { heading: '7. Use one accountable forwarder', paragraphs: ['Splitting clearance between multiple agents diffuses responsibility. One licensed agent with skin in the game chases every query until release.'] },
+    ],
+  },
+  {
+    slug: 'calculating-cbm-volumetric-weight',
+    title: 'How to Calculate CBM and Volumetric Weight (With Examples)',
+    excerpt: 'Two formulas decide most freight quotes. Learn them once and read any shipping invoice with confidence.',
+    category: 'Guides',
+    date: '2026-07-25',
+    readTime: '4 min read',
+    image: img('24244234'),
+    imageAlt: 'Aerial view of a cargo port with stacked containers',
+    author: 'Peter Ndaki',
+    sections: [
+      { heading: 'CBM for sea freight', paragraphs: ['CBM (cubic metres) is how LCL space is sold. Multiply length x width x height in metres for each package, then add them up.', 'Example: a pallet measuring 1.2 m x 1.0 m x 1.5 m = 1.8 CBM. Five of those pallets = 9 CBM.'] },
+      { heading: 'Volumetric weight for air freight', paragraphs: ['Airlines charge by chargeable weight: the greater of actual weight and volumetric weight, where volumetric weight in kg = length x width x height in cm divided by 6000.', 'Example: a carton 60 x 50 x 40 cm has a volume of 120,000 cm³, so its volumetric weight is 120,000 / 6000 = 20 kg. If it weighs 12 kg, you pay for 20 kg.'] },
+      { heading: 'Why the difference matters', paragraphs: ['Light, bulky cargo is punished by air but cheap by sea (measured in CBM). Dense, heavy cargo is cheap by air per kg but eats CBM on LCL. Knowing which side of the line you are on helps you pick the right mode.', 'Our calculator does both instantly — enter your dimensions and compare air versus sea on the same numbers.'] },
+      { heading: 'Practical packing tips', paragraphs: ['Three habits reduce chargeable cost:'], list: ['Disassemble anything that folds flat', 'Use standard pallet sizes to avoid wasted air in containers', 'Ask your supplier for compact packaging — it compounds across the whole order'] },
+    ],
+  },
+  {
+    slug: 'east-africa-transit-cargo-guide',
+    title: 'Moving Cargo Through Dar es Salaam to Zambia, DRC and Beyond',
+    excerpt: 'How transit cargo works via the Port of Dar es Salaam: bonds, routes and realistic timelines.',
+    category: 'Sea Freight',
+    date: '2026-07-02',
+    readTime: '6 min read',
+    image: img('31244440'),
+    imageAlt: 'Container port with cranes and ships',
+    author: 'Emmanuel Komba',
+    sections: [
+      { heading: 'Why Dar es Salaam is the gateway', paragraphs: ['The Port of Dar es Salaam is the natural seaport for six landlocked economies: Zambia, DR Congo, Malawi, Rwanda, Burundi and Uganda. Cargo landing at Dar reaches Lubumbashi in under 10 days by road — often faster and cheaper than southern routes.'] },
+      { heading: 'Transit bonds and the T1', paragraphs: ['Cargo moving through Tanzania without entering local consumption moves under a transit bond (the T1 procedure). A bonded carrier and a customs bond guarantee that the goods leave Tanzania; duties are paid in the destination country instead.', 'We arrange the bond, the bonded truck and the escort documentation as one service.'] },
+      { heading: 'The main corridors', paragraphs: ['Two corridors carry most transit volume:'], list: ['The Central Corridor: Dar es Salaam to Rwanda, Burundi and Uganda via truck (and rail to Isaka).', 'The TAZARA Corridor: Dar es Salaam to Kapiri Mposhi, Zambia, by rail, with road delivery onward to DRC.'] },
+      { heading: 'Realistic timelines', paragraphs: ['From vessel discharge: 3-5 days to Nakonde (Zambia border), 7-10 days to Lubumbashi (DRC), 5-7 days to Kigali (Rwanda). Add port release time of 2-4 days if documents are ready pre-arrival.'] },
+      { heading: 'Common pitfalls', paragraphs: ['The usual suspects: incomplete transit documentation, cargo not manifested correctly at origin, and trucks delayed waiting for bond release. All three are document problems, and all three are avoidable when one forwarder owns the chain end to end.'] },
+    ],
+  },
+];
+
+export function getPost(slug: string): Post | undefined {
+  return posts.find((p) => p.slug === slug);
+}
+
+export const postCategories = ['All', ...Array.from(new Set(posts.map((p) => p.category)))];
